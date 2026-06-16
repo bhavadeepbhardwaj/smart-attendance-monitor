@@ -1,0 +1,9 @@
+streamlit>=1.30.0
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# Face detection/recognition (wraps dlib). On some systems dlib needs cmake +
+# a C++ toolchain; see README for install notes.
+face_recognition>=1.3.0

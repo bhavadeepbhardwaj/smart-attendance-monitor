@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Biometric data + logs (never commit)
+data/
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Claude / agent config (do not commit)
+.claude/
+CLAUDE.md
