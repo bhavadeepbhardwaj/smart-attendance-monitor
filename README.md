@@ -130,6 +130,18 @@ _Add screenshots of each tab to `screenshots/` and reference them here._
 
 ---
 
+## Testing
+
+Unit tests cover the persistence layer (`db.py`, using a temp directory) and the
+enrollment/recognition logic (`recognizer.py`, with `face_recognition` mocked —
+so **no dlib install is needed to run the tests**):
+
+```bash
+pytest -q
+```
+
+---
+
 ## Future improvements (full-system roadmap)
 
 These are described in the project report and are intentionally **out of scope**
